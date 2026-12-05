@@ -46,7 +46,8 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
-![Uploading Screenshot 2026-12-05 231925.png…]()
+<img width="1047" height="570" alt="Screenshot 2026-12-05 231925" src="https://github.com/user-attachments/assets/b062d3e2-fb4b-4878-b017-0a0d782768ec" />
+
 
 ### Name: ESAIYA E
 ### Register Number: 26014140
